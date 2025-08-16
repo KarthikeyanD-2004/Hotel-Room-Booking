@@ -1,0 +1,14 @@
+# Node.js dependencies
+HotelReservationWeb/node_modules/
+node_modules/
+
+# Logs
+*.log
+
+# Database files
+*.db
+
+# OS junk
+.DS_Store
+Thumbs.db
+# Git ignore rules 
