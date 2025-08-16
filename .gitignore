@@ -1,3 +1,4 @@
+# Git ignore rules
 # Node.js dependencies
 HotelReservationWeb/node_modules/
 node_modules/
@@ -11,4 +12,4 @@ node_modules/
 # OS junk
 .DS_Store
 Thumbs.db
-# Git ignore rules 
+ 
