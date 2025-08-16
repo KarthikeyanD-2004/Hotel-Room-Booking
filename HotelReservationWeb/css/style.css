@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+  color: #007bff;
+}
+#floorButtons {
+  text-align: center;
+  margin-bottom: 20px;
+}
+#floorButtons button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+th {
+  background: #007bff;
+  color: white;
+}
+.available {
+  background: #d4edda;
+  cursor: pointer;
+}
+.booked {
+  background: #f8d7da;
+  cursor: not-allowed;
+}
+
+/* ---------------- Modal Styles ---------------- */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); /* dark overlay */
+}
+
+.modal-content {
+  background: white;
+  margin: 10% auto;
+  padding: 20px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+.close:hover {
+  color: red;
+}
+
+#bookingForm label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+#bookingForm input {
+  width: 95%;
+  margin: 5px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+#bookingForm button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+#bookingForm button:hover {
+  background: #0056b3;
+}
+
+/* ---------------- Payment Modal Styles ---------------- */
+#paymentModal .modal-content {
+  text-align: center;
+}
+#paymentText {
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+#confirmPayment {
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+}
+#confirmPayment:hover {
+  background: #218838;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}

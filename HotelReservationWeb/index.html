@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏰 Hotel SkyNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>🏰 Hotel SkyNest</h1>
+
+  <!-- Floor Buttons -->
+  <div id="floorButtons">
+    <button onclick="loadFloor(1)">Floor 1</button>
+    <button onclick="loadFloor(2)">Floor 2</button>
+    <button onclick="loadFloor(3)">Floor 3</button>
+  </div>
+
+  <!-- Rooms Table -->
+  <h2 id="floorTitle">Select a Floor</h2>
+  <table id="roomTable">
+    <thead>
+      <tr>
+        <th>Room Number</th>
+        <th>Type</th>
+        <th>Price</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h3 id="modalTitle">Book Room</h3>
+      <form id="bookingForm">
+        <input type="hidden" id="roomId">
+        <label>Name:</label>
+        <input type="text" id="name" required><br>
+        <label>Phone:</label>
+        <input type="text" id="phone" required><br>
+        <label>Email:</label>
+        <input type="email" id="email"><br>
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Payment Modal -->
+  <div id="paymentModal" class="modal">
+    <div class="modal-content">
+      <span id="closePaymentModal" class="close">&times;</span>
+      <h3>💳 Payment</h3>
+      <p id="paymentText"></p>
+      <button id="confirmPayment">Confirm & Pay</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
